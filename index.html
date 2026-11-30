@@ -31,324 +31,77 @@
       }
     }
 
-    body {
-  margin: 0;
-  color: var(—ink);
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system,
-    «Segoe UI», sans-serif;
-  line-height: 1.55;
-  background-color: var(—paper);
-  background-image: url(«./poker-table.png»);
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-}
+  body {
+    background-image:
+      linear-gradient(
+        rgba(255, 255, 255, 0.3),
+        rgba(255, 255, 255, 0.3)
+      ),
+      url("./poker-table.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
 
-    a {
-      color: inherit;
-    }
+  section,
+  .about,
+  .section-head,
+  .cards,
+  .card,
+  .eyebrow,
+  .number {
+    background: transparent !important;
+  }
+</style>
 
-    a:focus-visible {
-      outline: 3px solid var(--green);
-      outline-offset: 5px;
-    }
+<p>
+  Обирай свій темп і грай онлайн у зручний для себе час.
+</p>
+</div>
 
-    .wrap {
-      width: min(1100px, calc(100% - 40px));
-      margin-inline: auto;
-    }
+<div class="cards">
+  <article class="card">
+    <div class="number">01 / СПІЛЬНОТА</div>
+    <h3>Новини клубу</h3>
+    <p>Оголошення, оновлення та корисна інформація для учасників.</p>
+  </article>
 
-    header {
-      padding: 22px 0;
-      border-bottom: 1px solid var(--line);
-    }
+  <article class="card">
+    <div class="number">02 / ЗРУЧНІСТЬ</div>
+    <h3>Онлайн-доступ</h3>
+    <p>Грай із пристрою, який маєш під рукою, коли тобі зручно.</p>
+  </article>
 
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
+  <article class="card">
+    <div class="number">03 / ВИБІР</div>
+    <h3>Рішення за тобою</h3>
+    <p>
+      Обмірковуй кожен крок і обирай власну тактику —
+      без нав’язаних підказок.
+    </p>
+  </article>
+</div>
+</section>
 
-    .brand {
-      font-weight: 850;
-      letter-spacing: .06em;
-      text-decoration: none;
-    }
+<section aria-labelledby="play-title">
+  <div class="about">
+    <div class="eyebrow">ТВІЙ НАСТУПНИЙ ХІД</div>
+    <h2 id="play-title">Готовий зіграти?</h2>
 
-    .brand span {
-      color: var(--green);
-    }
-
-    .nav-link {
-      color: var(--muted);
-      font-size: .95rem;
-      text-decoration: none;
-    }
-
-    .hero {
-      padding: 86px 0 70px;
-      display: grid;
-      grid-template-columns: 1.15fr .85fr;
-      align-items: center;
-      gap: 44px;
-    }
-
-    .eyebrow {
-      color: var(--green);
-      font-size: .78rem;
-      font-weight: 800;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      max-width: 700px;
-      margin: 14px 0 18px;
-      font-size: clamp(2.7rem, 7vw, 5.8rem);
-      line-height: .98;
-      letter-spacing: -.065em;
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 28px;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 13px 19px;
-      border: 1px solid var(--green);
-      border-radius: 6px;
-      background: var(--green);
-      color: var(--paper);
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .visual {
-      min-height: 340px;
-      padding: 24px;
-      display: grid;
-      place-items: center;
-      overflow: hidden;
-      border-radius: 18px;
-      background:
-        radial-gradient(
-          circle at 70% 25%,
-          rgba(197, 227, 123, .8),
-          transparent 27%
-        ),
-        linear-gradient(145deg, #245e49, #173b31);
-      color: white;
-    }
-
-    .visual-mark {
-      width: min(230px, 70%);
-      aspect-ratio: 1;
-      display: grid;
-      place-items: center;
-      border: 1px solid rgba(255, 255, 255, .48);
-      border-radius: 50%;
-      font-size: clamp(3rem, 8vw, 5.5rem);
-      font-weight: 800;
-      letter-spacing: -.08em;
-      transform: rotate(-9deg);
-    }
-
-    section {
-      padding: 54px 0;
-    }
-
-    #about {
-      scroll-margin-top: 24px;
-    }
-
-    .section-head {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 20px;
-      margin-bottom: 24px;
-    }
-
-    h2 {
-      margin: 0;
-      font-size: clamp(1.8rem, 4vw, 3rem);
-      letter-spacing: -.045em;
-    }
-
-    .section-head p {
-      max-width: 430px;
-      margin: 0;
-      color: var(--muted);
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-    }
-
-    .card {
-      min-height: 190px;
-      padding: 24px;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      background: var(--white);
-    }
-
-    .card .number {
-      color: var(--green);
-      font-size: .82rem;
-      font-weight: 800;
-    }
-
-    .card h3 {
-      margin: 24px 0 8px;
-    }
-
-    .card p,
-    .about p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    .about {
-      padding: 32px;
-      border-radius: 12px;
-      background: #12382c;
-    }
-
-    .about .tagline {
-      margin-top: 24px;
-    }
-
-    footer {
-      margin-top: 64px;
-      padding: 24px 0;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: .9rem;
-    }
-
-    @media (max-width: 720px) {
-      body {
-        background-attachment: scroll;
-      }
-
-      .hero {
-        grid-template-columns: 1fr;
-        padding: 58px 0 42px;
-      }
-
-      .visual {
-        min-height: 240px;
-      }
-
-      .cards {
-        grid-template-columns: 1fr;
-      }
-
-      .section-head {
-        display: grid;
-        grid-template-columns: 1fr;
-      }
-
-      .about {
-        padding: 24px;
-      }
-    }
-  </style>
-</head>
-
-<body>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="#" aria-label="Poker Vibe UA — головна">
-        POKER <span>VIBE</span> UA
+    <div class="actions">
+      <a
+        class="button"
+        href="https://t.me/+7Ab4kYE21vY1MTI0"
+        rel="noopener"
+      >
+        ГРАТИ ЗАРАЗ ↗
       </a>
-      <a class="nav-link" href="#about">Про спільноту</a>
     </div>
-  </header>
 
-  <main>
-    <div class="wrap">
-      <section class="hero">
-        <div>
-          <div class="eyebrow">Спільнота гравців</div>
-          <h1>Гра починається зі спілкування.</h1>
-
-          <div class="actions">
-            <a
-              class="button"
-              href="https://t.me/+7Ab4kYE21vY1MTI0"
-              rel="noopener"
-            >
-              Зв’язатися з клубом
-            </a>
-          </div>
-        </div>
-
-        <div class="visual" aria-hidden="true">
-          <div class="visual-mark">PV</div>
-        </div>
-      </section>
-
-      <section id="about" aria-labelledby="about-title">
-        <div class="section-head">
-          <h2 id="about-title">У центрі — гра</h2>
-          <p>
-            Залишайся зосередженим на тому, що відбувається зараз.
-            Обирай свій темп і грай онлайн у зручний для себе час.
-          </p>
-        </div>
-
-        <div class="cards">
-          <article class="card">
-            <div class="number">01 / СПІЛЬНОТА</div>
-            <h3>Новини клубу</h3>
-            <p>Оголошення, оновлення та корисна інформація для учасників.</p>
-          </article>
-
-          <article class="card">
-            <div class="number">02 / ЗРУЧНІСТЬ</div>
-            <h3>Онлайн-доступ</h3>
-            <p>Грай із пристрою, який маєш під рукою, коли тобі зручно.</p>
-          </article>
-
-          <article class="card">
-            <div class="number">03 / ВИБІР</div>
-            <h3>Рішення за тобою</h3>
-            <p>
-              Обмірковуй кожен крок і обирай власну тактику —
-              без нав’язаних підказок.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section aria-labelledby="play-title">
-        <div class="about">
-          <div class="eyebrow">ТВІЙ НАСТУПНИЙ ХІД</div>
-          <h2 id="play-title">Готовий зіграти?</h2>
-
-          <div class="actions">
-            <a
-              class="button"
-              href="https://t.me/+7Ab4kYE21vY1MTI0"
-              rel="noopener"
-            >
-              ГРАТИ ЗАРАЗ ↗
-            </a>
-          </div>
-
-          <p class="tagline">Poker Vibe UA — менше шуму, більше гри!</p>
-        </div>
-      </section>
+    <p class="tagline">Poker Vibe UA — менше шуму, більше гри!</p>
+  </div>
+</section>
     </div>
   </main>
 
