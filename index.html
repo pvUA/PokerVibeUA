@@ -134,9 +134,22 @@
       text-decoration: none;
     }
 
-    . .visual {
-  background: transparent;
-}
+     .visual {
+      min-height: 340px;
+      padding: 24px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      border-radius: 18px;
+      background:
+        radial-gradient(
+          circle at 70% 25%,
+          rgba(197, 227, 123, .8),
+          transparent 27%
+        ),
+        linear-gradient(145deg, #245e49, #173b31);
+      color: white;
+    }
 
     .visual-mark {
       width: min(230px, 70%);
