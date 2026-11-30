@@ -134,20 +134,22 @@
       text-decoration: none;
     }
 
-.visual {
-  min-height: 340px;
-  padding: 24px;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-  border-radius: 18px;
+    . .visual {
   background: transparent;
-  color: white;
 }
 
-.visual-mark {
-  background: transparent;
-}
+    .visual-mark {
+      width: min(230px, 70%);
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, .48);
+      border-radius: 50%;
+      font-size: clamp(3rem, 8vw, 5.5rem);
+      font-weight: 800;
+      letter-spacing: -.08em;
+      transform: rotate(-9deg);
+    }
     section {
       padding: 54px 0;
     }
