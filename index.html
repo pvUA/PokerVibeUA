@@ -240,18 +240,19 @@
       font-size: .9rem;
     }
 
-    @media (max-width: 720px) {
+   @media (max-width: 720px) {
       body {
         background-attachment: scroll;
       }
 
-      .hero {
+     .hero {
         grid-template-columns: 1fr;
-        padding: 58px 0 42px;
+        padding: 56px 0 42px;
+        gap: 28px;
       }
 
       .visual {
-        min-height: 240px;
+        min-height: 260px;
       }
 
       .cards {
@@ -259,8 +260,8 @@
       }
 
       .section-head {
-        display: grid;
-        grid-template-columns: 1fr;
+        align-items: flex-start;
+        flex-direction: column;
       }
 
       .about {
