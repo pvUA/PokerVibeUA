@@ -7,6 +7,13 @@
   <title>Poker Vibe UA — інформація про спільноту</title>
   <meta name="description" content="Інформація про спільноту Poker Vibe UA та її події.">
 
+  <!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poker Vibe UA</title>
+
   <style>
     :root {
       --paper: #09251d;
@@ -31,34 +38,61 @@
       }
     }
 
-  body {
-    background-image:
-      linear-gradient(
-        rgba(255, 255, 255, 0.3),
-        rgba(255, 255, 255, 0.3)
-      ),
-      url("./poker-table.png");
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-  }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      color: var(--ink);
+      background-color: var(--paper);
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.3)),
+        url("./poker-table.png");
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
 
-  section,
-  .about,
-  .section-head,
-  .cards,
-  .card,
-  .eyebrow,
-  .number {
-    background: transparent !important;
-  }
-</style>
+    section,
+    .about,
+    .section-head,
+    .cards,
+    .card,
+    .eyebrow,
+    .number {
+      background: transparent !important;
+    }
 
-<p>
-  Обирай свій темп і грай онлайн у зручний для себе час.
-</p>
-</div>
+    .content {
+      padding: 48px 24px;
+      text-align: center;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 8px;
+      background: var(--green);
+      color: var(--paper);
+      font-weight: bold;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="content">
+    <div class="actions">
+      <a class="button" href="https://t.me/+7Ab4kYE21vY1MTI0" rel="noopener">
+        ГРАТИ ЗАРАЗ ↗
+      </a>
+    </div>
+
+    <p class="tagline">Poker Vibe UA — менше шуму, більше гри!</p>
+    <p>Обирай свій темп і грай онлайн у зручний для себе час.</p>
+  </main>
+</body>
+</html>
+
 
 <div class="cards">
   <article class="card">
